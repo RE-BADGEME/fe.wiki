@@ -23,3 +23,13 @@ frontend:
     paths:
       - node_modules/**/*
 ```
+
+# 버전을 낮췄더니...
+
+![image](https://github.com/RE-BADGEME/fe/assets/107862297/ea28679a-677c-4f3a-819d-e5bbcf5a97fb)
+
+NEXT JS 14버전이 필요로하는 최소 node 버전 18.17.0을 충족하지 못해서 에러가 발생했다.
+
+# DOCKER를 말자
+
+이제 나머지 방법은 도커 이미지로 관리를 하는 방법이다.
