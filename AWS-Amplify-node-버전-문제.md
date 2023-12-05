@@ -33,3 +33,8 @@ NEXT JS 14버전이 필요로하는 최소 node 버전 18.17.0을 충족하지 �
 # DOCKER를 말자
 
 이제 나머지 방법은 도커 이미지로 관리를 하는 방법이다.
+
+# 도커 설치
+
+Bios 설정 문제가 뜬다면 해당 개시물을 보면 답이 나와있다.
+[도커 BIOS 문제 해결](https://velog.io/@mimmel/Window-10-docker-desktop-is-unable-to-detect-a-c-Docker-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)
