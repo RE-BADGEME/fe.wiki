@@ -14,4 +14,12 @@
 
 [다이나모 디비에 대해서 완벽하게 이해하기](https://www.youtube.com/watch?v=I7zcRxHbo98)
 
+# 이제 Lambda와 DynamoDB를 연동해서 Lambda를 활용한 API를 만들어보도록 하겠습니다.
+
+![image](https://github.com/RE-BADGEME/fe/assets/107862297/4677a439-ee7a-41c7-b99c-1c87d6987e99)
+
+AWS 람다 콘솔에 들어가서 
+
+
+
 
