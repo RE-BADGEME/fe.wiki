@@ -28,6 +28,10 @@ const nextConfig = {
 
 일단은 `nextConfig` 속성에서 dangerouslyAllowSVG를 true로 설정해뒀다. 허나 이는 위험한 방법이라고 생각한다. 누가 simpleIcons에 이상한 문제를 일으키는 코드를 넣을 수 도 있으니까...!!
 
+SVG files can contain scripts, and allowing them without proper validation can expose your application to cross-site scripting (XSS) attacks.
+XSS공격에도 당할 수 있다고 한다.
+
+
 그리고 svg 자체가 html코드랑 유사해서 이러한 문제가 더 심각할 수 도 있다고 한다... 따라서 svg를 이미지 url안에 넣는 방식은 최대한 피해야 할 것 같다.
 
 이러한 문제를 해결하기 위해서 조금 더 리서치가 필요하다. 
