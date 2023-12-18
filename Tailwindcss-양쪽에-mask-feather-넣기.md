@@ -1,3 +1,7 @@
+
+![image](https://github.com/RE-BADGEME/fe/assets/107862297/21b02461-a032-4548-8402-ceab13dc45e8)
+
+
 ```javascript
 
         <div className="w-full relative bg-white">
